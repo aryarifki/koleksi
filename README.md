@@ -1,10 +1,20 @@
-# 🗃️ Koleksi Skills Agen AI (350+ Specialized Skills)
+# Koleksi Skills Agen AI (350+ Specialized Skills)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Stack-Python-1E293B?style=flat-square&logo=python&logoColor=white" alt="Primary Stack: Python" />
+</p>
 
 Repositori ini berisi kurasi dan koleksi lengkap **350 skill spesialis** untuk agen AI (Google Antigravity, OpenCode, Claude Code, dan AI Coding Agents lainnya). Seluruh skill telah dikelompokkan secara terstruktur ke dalam 7 kategori utama agar mudah dicari, dipelajari, dan digunakan sesuai kebutuhan.
 
 ---
 
-## 📊 Ringkasan Kategori
+## Table of Contents
+
+- [Ringkasan Kategori](#ringkasan-kategori)
+- [Cara Menggunakan Skill di AI Agent](#cara-menggunakan-skill-di-ai-agent)
+- [Indeks Lengkap Seluruh Skill (350 Skills)](#indeks-lengkap-seluruh-skill-350-skills)
+
+## Ringkasan Kategori
 
 | Folder Kategori | Nama Kategori | Jumlah Skill | Fokus Utama |
 | :--- | :--- | :---: | :--- |
@@ -19,7 +29,7 @@ Repositori ini berisi kurasi dan koleksi lengkap **350 skill spesialis** untuk a
 
 ---
 
-## 🚀 Cara Menggunakan Skill di AI Agent
+## Cara Menggunakan Skill di AI Agent
 
 ### 1. Di Google Antigravity
 Tempatkan folder skill yang diinginkan ke dalam direktori skill Antigravity:
@@ -38,9 +48,9 @@ Gunakan pola *On-Demand Router* (`skills-navigator`): simpan seluruh koleksi ini
 
 ---
 
-## 📑 Indeks Lengkap Seluruh Skill (350 Skills)
+## Indeks Lengkap Seluruh Skill (350 Skills)
 
-### 📂 [Cloud Infrastructure & Google Cloud](./01-cloud-infrastructure-google) (146 skills)
+### [Cloud Infrastructure & Google Cloud](./01-cloud-infrastructure-google) (146 skills)
 
 | No | Nama Skill | Deskripsi |
 | :---: | :--- | :--- |
@@ -193,7 +203,7 @@ Gunakan pola *On-Demand Router* (`skills-navigator`): simpan seluruh koleksi ini
 
 ---
 
-### 📂 [Artificial Intelligence & Machine Learning](./02-ai-and-machine-learning) (39 skills)
+### [Artificial Intelligence & Machine Learning](./02-ai-and-machine-learning) (39 skills)
 
 | No | Nama Skill | Deskripsi |
 | :---: | :--- | :--- |
@@ -239,7 +249,7 @@ Gunakan pola *On-Demand Router* (`skills-navigator`): simpan seluruh koleksi ini
 
 ---
 
-### 📂 [Security, Pentest & SecOps](./03-security-and-penetration-testing) (33 skills)
+### [Security, Pentest & SecOps](./03-security-and-penetration-testing) (33 skills)
 
 | No | Nama Skill | Deskripsi |
 | :---: | :--- | :--- |
@@ -279,7 +289,7 @@ Gunakan pola *On-Demand Router* (`skills-navigator`): simpan seluruh koleksi ini
 
 ---
 
-### 📂 [Software Engineering & Database Architecture](./04-software-engineering-and-development) (22 skills)
+### [Software Engineering & Database Architecture](./04-software-engineering-and-development) (22 skills)
 
 | No | Nama Skill | Deskripsi |
 | :---: | :--- | :--- |
@@ -308,7 +318,7 @@ Gunakan pola *On-Demand Router* (`skills-navigator`): simpan seluruh koleksi ini
 
 ---
 
-### 📂 [DevOps, CI/CD, SRE & Reverse Engineering](./05-devops-cicd-and-sre) (15 skills)
+### [DevOps, CI/CD, SRE & Reverse Engineering](./05-devops-cicd-and-sre) (15 skills)
 
 | No | Nama Skill | Deskripsi |
 | :---: | :--- | :--- |
@@ -330,7 +340,7 @@ Gunakan pola *On-Demand Router* (`skills-navigator`): simpan seluruh koleksi ini
 
 ---
 
-### 📂 [Product Management, UX & Business Strategy](./06-product-management-and-strategy) (70 skills)
+### [Product Management, UX & Business Strategy](./06-product-management-and-strategy) (70 skills)
 
 | No | Nama Skill | Deskripsi |
 | :---: | :--- | :--- |
@@ -407,7 +417,7 @@ Gunakan pola *On-Demand Router* (`skills-navigator`): simpan seluruh koleksi ini
 
 ---
 
-### 📂 [Antigravity, Swarms & Orchestration Frameworks](./07-antigravity-and-agent-frameworks) (25 skills)
+### [Antigravity, Swarms & Orchestration Frameworks](./07-antigravity-and-agent-frameworks) (25 skills)
 
 | No | Nama Skill | Deskripsi |
 | :---: | :--- | :--- |
@@ -439,3 +449,12 @@ Gunakan pola *On-Demand Router* (`skills-navigator`): simpan seluruh koleksi ini
 
 ---
 
+---
+
+## License
+
+All rights reserved unless otherwise noted in this repository.
+
+---
+
+<p align="center">Maintained by <a href="https://github.com/aryarifki">Arya Rifki</a> · <a href="https://avenia.my.id">avenia.my.id</a></p>
